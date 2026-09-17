@@ -50,7 +50,7 @@ Read [source routing](references/source-routing.md) and use the simplest approve
 
 - For a supported public YouTube URL, prefer the approved Gemini video-analysis tool.
 - For an authorized supplied file or unsupported source, combine available transcript, media inspection, frame extraction, vision, and browser tools without pretending a partial route reviewed more than it did.
-- Use the existing OpenClaw browser for interactive pages, screenshots, page states, console messages, request details, and traces when those facts matter.
+- Use the active runtime's approved browser for interactive pages, screenshots and page states when those facts matter. In ChatGPT/Codex read [native runtime](references/chatgpt-codex.md); use OpenClaw browser instructions only on OpenClaw.
 - Use web search or page extraction for research and readable page text; it does not replace interactive browser work.
 - Inspect exact moments with approved media or frame tools when normal model sampling may miss a fast click, transition, small text, timing detail, or other material fact.
 

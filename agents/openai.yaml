@@ -1,0 +1,4 @@
+interface:
+  default_prompt: "Use $z-video-analysis for the requested ZedBiz workflow."
+  display_name: "Z Video Analysis"
+  short_description: "Help with Z Video Analysis tasks"
