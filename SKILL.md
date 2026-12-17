@@ -80,6 +80,7 @@ Use the shortest suitable format from [analysis patterns](references/analysis-pa
 - **Timestamps:** where they help verification or reuse;
 - **Checked elsewhere:** current facts independently verified outside the video;
 - **Uncertain or unavailable:** missing sections, weak audio, sampled motion, unreadable text, inaccessible content, or unverified claims; and
+- Filing: if you save a review note, contact sheet or evidence file, hand it to `z-files-folders` to place in the assignment's Assignment-Records. Do not create a new folder scheme here.
 - **Next action:** one useful action, responsible role, deliverable, and destination when follow-up work is requested.
 
 Report the video model and available usage details when a paid or metered video-analysis tool was used.
